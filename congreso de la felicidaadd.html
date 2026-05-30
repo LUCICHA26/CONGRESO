@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripción - Congreso de la Felicidad</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #f9d423, #ff4e50);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: rgba(255, 255, 255, 0.8);
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      color: #ff4e50;
+      font-size: 2.5em;
+    }
+    header p {
+      color: #333;
+      font-size: 1.2em;
+    }
+    .form-container {
+      background-color: #fff;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .form-container h2 {
+      text-align: center;
+      color: #f9d423;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #333;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #ff4e50;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      margin-top: 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1em;
+      width: 100%;
+    }
+    button:hover {
+      background-color: #f9d423;
+      color: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: rgba(255,255,255,0.8);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Congreso de la Felicidad</h1>
+    <p>¡Únete a un evento lleno de alegría, aprendizaje y bienestar!</p>
+  </header>
+
+  <div class="form-container">
+    <h2>Formulario de Inscripción</h2>
+    <form>
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="telefono">Teléfono:</label>
+      <input type="tel" id="telefono" name="telefono">
+
+      <label for="ciudad">Ciudad:</label>
+      <input type="text" id="ciudad" name="ciudad">
+
+      <label for="modalidad">Modalidad de participación:</label>
+      <select id="modalidad" name="modalidad" required>
+        <option value="">Seleccione una opción</option>
+        <option value="presencial">Presencial</option>
+        <option value="virtual">Virtual</option>
+      </select>
+
+      <label for="comentarios">Comentarios adicionales:</label>
+      <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+
+      <button type="submit">Enviar inscripción</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2026 Congreso de la Felicidad - Mérida, Yucatán</p>
+  </footer>
+</body>
+</html>
